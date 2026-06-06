@@ -1,0 +1,16 @@
+payment_id,order_id,payment_method,payment_status
+P001,O001,UPI,Success
+P002,O002,Card,Failed
+P003,O003,Cash,Success
+P004,O004,UPI,Success
+P005,O005,Card,Success
+P006,O006,UPI,Failed
+P007,O007,Cash,Success
+P008,O008,Card,Success
+P009,O009,UPI,Success
+P010,O010,Cash,Success
+P011,O011,Card,Success
+P012,O012,UPI,Failed
+P013,O013,Card,Success
+P014,O014,UPI,Success
+P015,O015,Cash,Success
